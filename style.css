@@ -1,0 +1,103 @@
+* {
+    font-family: verdana;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header img {
+    max-width: 120px;
+    margin-top: 10px;
+}
+.container {
+    display: flex;
+}
+aside {
+    background-color: #34495E;
+    color: white;
+    width: 20%;
+    padding: 15px;
+    min-height: 600px;
+}
+aside h2 {
+    color: white;
+}
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+aside li {
+    padding: 10px;
+    margin: 5px 0;
+}
+aside li:hover {
+    background-color: #1ABC9C;
+    cursor: pointer;
+}
+main {
+    width: 80%;
+}
+
+article {
+    background-image: url('tlo.jpg');
+    background-size: cover;
+    color: #2C3E50;
+    min-height: 250px;
+    padding: 30px;
+    font-size: 120%;
+}
+
+article a {
+    color: #E74C3C;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+section {
+    background-color: #ECF0F1;
+    border: 2px solid #BDC3C7;
+    border-radius: 8px;
+    padding: 15px;
+    width: 45%;
+    min-height: 180px;
+    transition: 0.3s;
+}
+section:hover {
+    background-color: #1ABC9C;
+    box-shadow: 5px 5px 10px grey;
+    transform: scale(1.05);
+}
+section h3 {
+    text-align: center;
+    color: #E74C3C;
+    letter-spacing: 2px;
+}
+section ul {
+    list-style: square;
+    margin-left: 20px;
+}
+footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 90%;
+}
+footer img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
